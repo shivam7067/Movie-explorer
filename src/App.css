@@ -1,0 +1,66 @@
+
+
+	
+  body {
+		font-family: Arial, sans-serif;
+		background-color: rgb(11, 2, 2);
+		color:white;
+		margin: 0;
+		padding: 0;
+	}
+
+	.navbar {
+		background: #081755;
+		display: flex;
+		align-items: center;
+		gap: 3rem;
+		padding: 1rem 2rem;
+	}
+
+	.navbar a {
+		color: #fff;
+		text-decoration: none;
+	}
+
+	.logo {
+		color: #fff;
+	}
+
+	.home form {
+		display: flex;
+		justify-content: center;
+		margin: 1rem;
+	}
+
+	.searchInput {
+		padding: 10px;
+	}
+
+	.movie-list {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 1rem;
+	}
+
+	.movie-card {
+		background: #04042b;
+		padding: 1rem;
+		border-radius: 8px;
+		width: 210px;
+		text-align: center;
+    border: 1px solid #610be1;
+	}
+  .movie-list :hover{
+    border: 1px solid #fff;
+   transform: scale(1.05);
+  }
+
+	.movie-card img {
+		width: 100%;
+    border-radius: 8px;
+	}
+
+	.movie-card a {
+		color: #fff;
+	}
